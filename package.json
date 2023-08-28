@@ -19,10 +19,10 @@
   },
   "scripts": {
     "frontend": "yarn workspace frontend dev",
-    "build": "yarn workspace frontend build",
+    "build": "node init && yarn workspace frontend build",
     "backend": "yarn workspace backend dev",
-    "dev": "concurrently --kill-others-on-fail \"yarn backend\" \"yarn frontend\"",
-    "start": "yarn build && yarn workspace backend start"
+    "dev": "node init && concurrently --kill-others-on-fail \"yarn backend\" \"yarn frontend\"",
+    "start": "node init && yarn build && yarn workspace backend start"
   },
   "version": "0.0.0"
 }
